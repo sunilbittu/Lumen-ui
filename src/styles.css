@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Lumen UI design tokens.
+ *
+ * A clean, high-contrast, neutral palette inspired by Uber's Base design
+ * system. Tokens are prefixed with `--lumen-` so they never collide with a
+ * consuming application's own CSS variables.
+ */
+@layer base {
+  :root {
+    --lumen-background: 0 0% 100%;
+    --lumen-foreground: 0 0% 9%;
+
+    --lumen-card: 0 0% 100%;
+    --lumen-card-foreground: 0 0% 9%;
+
+    --lumen-popover: 0 0% 100%;
+    --lumen-popover-foreground: 0 0% 9%;
+
+    --lumen-primary: 0 0% 9%;
+    --lumen-primary-foreground: 0 0% 98%;
+
+    --lumen-secondary: 0 0% 96%;
+    --lumen-secondary-foreground: 0 0% 9%;
+
+    --lumen-muted: 0 0% 96%;
+    --lumen-muted-foreground: 0 0% 45%;
+
+    --lumen-accent: 0 0% 96%;
+    --lumen-accent-foreground: 0 0% 9%;
+
+    --lumen-destructive: 0 72% 51%;
+    --lumen-destructive-foreground: 0 0% 98%;
+
+    --lumen-success: 142 71% 45%;
+    --lumen-success-foreground: 0 0% 98%;
+
+    --lumen-warning: 38 92% 50%;
+    --lumen-warning-foreground: 0 0% 9%;
+
+    --lumen-border: 0 0% 90%;
+    --lumen-input: 0 0% 90%;
+    --lumen-ring: 0 0% 9%;
+
+    --lumen-radius: 0.5rem;
+  }
+
+  .dark {
+    --lumen-background: 0 0% 7%;
+    --lumen-foreground: 0 0% 98%;
+
+    --lumen-card: 0 0% 9%;
+    --lumen-card-foreground: 0 0% 98%;
+
+    --lumen-popover: 0 0% 9%;
+    --lumen-popover-foreground: 0 0% 98%;
+
+    --lumen-primary: 0 0% 98%;
+    --lumen-primary-foreground: 0 0% 9%;
+
+    --lumen-secondary: 0 0% 15%;
+    --lumen-secondary-foreground: 0 0% 98%;
+
+    --lumen-muted: 0 0% 15%;
+    --lumen-muted-foreground: 0 0% 64%;
+
+    --lumen-accent: 0 0% 15%;
+    --lumen-accent-foreground: 0 0% 98%;
+
+    --lumen-destructive: 0 72% 51%;
+    --lumen-destructive-foreground: 0 0% 98%;
+
+    --lumen-success: 142 71% 45%;
+    --lumen-success-foreground: 0 0% 98%;
+
+    --lumen-warning: 38 92% 50%;
+    --lumen-warning-foreground: 0 0% 9%;
+
+    --lumen-border: 0 0% 18%;
+    --lumen-input: 0 0% 18%;
+    --lumen-ring: 0 0% 83%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--lumen-border));
+  }
+}
